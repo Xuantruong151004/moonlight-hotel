@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonlight Hotel & Resort | Quy Nhon Beach</title>
+    <meta name="description" content="Moonlight Hotel & Resort - Khách sạn sang trọng bên bờ biển Quy Nhơn. Trải nghiệm nghỉ dưỡng tuyệt vời với view biển tuyệt đẹp, nhà hàng cao cấp, spa thư giãn.">
+    <meta name="keywords" content="Moonlight Hotel, khách sạn Quy Nhơn, resort biển, nghỉ dưỡng, Gia Lai">
+    <meta property="og:title" content="Moonlight Hotel & Resort | Quy Nhon">
+    <meta property="og:description" content="Khách sạn sang trọng bên bờ biển Quy Nhơn - Trải nghiệm đẳng cấp 5 sao">
+    <meta property="og:image" content="images/exterior.png">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <span class="logo-icon">☽</span>
+                <div class="logo-text">
+                    <span class="logo-name">MOONLIGHT</span>
+                    <span class="logo-sub">HOTEL & RESORT</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#rooms">Phòng</a></li>
+                <li><a href="#services">Dịch vụ</a></li>
+                <li><a href="#gallery">Hình ảnh</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+                <li><a href="#booking" class="btn-book-nav">ĐẶT PHÒNG</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('images/exterior.png')"></div>
+            <div class="slide" style="background-image: url('images/room.png')"></div>
+            <div class="slide" style="background-image: url('images/pool.png')"></div>
+            <div class="slide" style="background-image: url('images/restaurant.png')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-welcome animate-fade">Chào mừng đến với</p>
+            <h1 class="hero-title animate-fade">MOONLIGHT</h1>
+            <p class="hero-subtitle animate-fade">HOTEL & RESORT</p>
+            <p class="hero-desc animate-fade">Nơi ánh trăng gặp biển xanh — Trải nghiệm nghỉ dưỡng đẳng cấp bên bờ biển Quy Nhơn</p>
+            <a href="#booking" class="btn-hero animate-fade">ĐẶT PHÒNG NGAY</a>
+        </div>
+        <div class="hero-slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+        </div>
+        <div class="scroll-indicator">
+            <span>Cuộn xuống</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Booking Bar -->
+    <section id="booking" class="booking-bar">
+        <div class="container">
+            <h2 class="booking-title">ĐẶT PHÒNG</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="booking-field">
+                    <label><i class="fas fa-calendar-alt"></i> Ngày nhận phòng</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="booking-field">
+                    <label><i class="fas fa-calendar-alt"></i> Ngày trả phòng</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="booking-field">
+                    <label><i class="fas fa-user"></i> Khách</label>
+                    <select id="guests">
+                        <option>1 người lớn</option>
+                        <option selected>2 người lớn</option>
+                        <option>2 người lớn, 1 trẻ em</option>
+                        <option>3 người lớn</option>
+                    </select>
+                </div>
+                <div class="booking-field">
+                    <label><i class="fas fa-tag"></i> Mã khuyến mãi</label>
+                    <input type="text" placeholder="Nhập mã giảm giá">
+                </div>
+                <button type="submit" class="btn-search">
+                    <i class="fas fa-search"></i> TÌM PHÒNG
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Về chúng tôi</span>
+                <h2>Chào mừng đến <span class="gold">Moonlight</span></h2>
+                <div class="divider"><span>☽</span></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="images/lobby.png" alt="Sảnh khách sạn Moonlight" loading="lazy">
+                    <div class="about-badge">
+                        <span class="badge-number">5</span>
+                        <span class="badge-star">★</span>
+                        <span class="badge-text">Tiêu chuẩn</span>
+                    </div>
+                </div>
+                <div class="about-text reveal-right">
+                    <h3>Nơi ánh trăng gặp biển xanh</h3>
+                    <p>Moonlight Hotel & Resort tọa lạc tại vị trí đắc địa bên bờ biển Quy Nhơn, nơi bạn có thể tận hưởng không gian nghỉ dưỡng sang trọng với tầm nhìn ra biển tuyệt đẹp.</p>
+                    <p>Với kiến trúc hiện đại kết hợp nét đẹp truyền thống, Moonlight mang đến trải nghiệm lưu trú đẳng cấp 5 sao với đầy đủ tiện nghi cao cấp: hồ bơi vô cực, spa thư giãn, nhà hàng ẩm thực quốc tế, và dịch vụ chăm sóc tận tâm.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Phòng & Suite</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Năm kinh nghiệm</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Khách hài lòng</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Phòng nghỉ</span>
+                <h2>Phòng & <span class="gold">Suite</span></h2>
+                <div class="divider"><span>☽</span></div>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card reveal-up">
+                    <div class="room-image">
+                        <img src="images/room.png" alt="Phòng Deluxe Ocean View" loading="lazy">
+                        <div class="room-badge">PHỔ BIẾN</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Ocean View</h3>
+                        <p>Phòng sang trọng với tầm nhìn trực diện ra biển, ban công riêng, giường King-size.</p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-wifi"></i> Wifi miễn phí</li>
+                            <li><i class="fas fa-snowflake"></i> Điều hòa</li>
+                            <li><i class="fas fa-tv"></i> Smart TV 55"</li>
+                            <li><i class="fas fa-bath"></i> Bồn tắm</li>
+                        </ul>
+                        <div class="room-price">
+                            <span class="price">1,800,000₫</span>
+                            <span class="per-night">/ đêm</span>
+                        </div>
+                        <a href="#booking" class="btn-room">ĐẶT NGAY</a>
+                    </div>
+                </div>
+
+                <div class="room-card reveal-up">
+                    <div class="room-image">
+                        <img src="images/lobby.png" alt="Phòng Premium Suite" loading="lazy">
+                        <div class="room-badge gold-badge">CAO CẤP</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Premium Suite</h3>
+                        <p>Suite cao cấp với phòng khách riêng, view biển panorama, tiện nghi đẳng cấp quốc tế.</p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-wifi"></i> Wifi miễn phí</li>
+                            <li><i class="fas fa-concierge-bell"></i> Butler 24/7</li>
+                            <li><i class="fas fa-glass-martini-alt"></i> Mini bar</li>
+                            <li><i class="fas fa-hot-tub"></i> Jacuzzi</li>
+                        </ul>
+                        <div class="room-price">
+                            <span class="price">3,500,000₫</span>
+                            <span class="per-night">/ đêm</span>
+                        </div>
+                        <a href="#booking" class="btn-room">ĐẶT NGAY</a>
+                    </div>
+                </div>
+
+                <div class="room-card reveal-up">
+                    <div class="room-image">
+                        <img src="images/exterior.png" alt="Phòng Presidential Suite" loading="lazy">
+                        <div class="room-badge gold-badge">VIP</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Suite</h3>
+                        <p>Suite tổng thống với không gian rộng rãi, phòng khách + phòng ngủ riêng biệt, dịch vụ VIP.</p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-wifi"></i> Wifi miễn phí</li>
+                            <li><i class="fas fa-car"></i> Đưa đón sân bay</li>
+                            <li><i class="fas fa-utensils"></i> Bữa sáng</li>
+                            <li><i class="fas fa-spa"></i> Spa miễn phí</li>
+                        </ul>
+                        <div class="room-price">
+                            <span class="price">6,800,000₫</span>
+                            <span class="per-night">/ đêm</span>
+                        </div>
+                        <a href="#booking" class="btn-room">ĐẶT NGAY</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-label">Dịch vụ</span>
+                <h2>Tiện nghi & <span class="gold">Dịch vụ</span></h2>
+                <div class="divider"><span>☽</span></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-swimming-pool"></i></div>
+                    <h3>Hồ bơi vô cực</h3>
+                    <p>Hồ bơi vô cực trên cao với tầm nhìn panorama ra biển, mở cửa từ 6:00 sáng đến 21:00 tối.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    <h3>Spa & Wellness</h3>
+                    <p>Trung tâm spa cao cấp với liệu pháp massage truyền thống và hiện đại, giúp thư giãn toàn diện.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Nhà hàng & Bar</h3>
+                    <p>Nhà hàng ẩm thực quốc tế với hải sản tươi sống, sky bar lãng mạn với cocktail đặc biệt.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3>Gym & Fitness</h3>
+                    <p>Phòng tập gym hiện đại với đầy đủ trang thiết bị, HLV cá nhân hỗ trợ 24/7.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-umbrella-beach"></i></div>
+                    <h3>Bãi biển riêng</h3>
+                    <p>Bãi biển riêng với ghế dài, dù che nắng, dịch vụ đồ uống tại chỗ.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-shuttle-van"></i></div>
+                    <h3>Đưa đón sân bay</h3>
+                    <p>Dịch vụ xe đưa đón sân bay Phù Cát miễn phí cho khách lưu trú từ 2 đêm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Thư viện ảnh</span>
+                <h2>Khám phá <span class="gold">Moonlight</span></h2>
+                <div class="divider"><span>☽</span></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large reveal-up" data-caption="Toàn cảnh khách sạn & bãi biển">
+                    <img src="images/exterior.png" alt="Ngoại cảnh khách sạn Moonlight" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Ngoại cảnh</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-caption="Phòng nghỉ sang trọng view biển">
+                    <img src="images/room.png" alt="Phòng ngủ" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Phòng ngủ</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-caption="Sảnh đón tiếp sang trọng">
+                    <img src="images/lobby.png" alt="Sảnh khách sạn" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Sảnh khách sạn</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-caption="Hồ bơi vô cực view biển">
+                    <img src="images/pool.png" alt="Hồ bơi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Hồ bơi</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-caption="Nhà hàng ẩm thực cao cấp">
+                    <img src="images/restaurant.png" alt="Nhà hàng" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Nhà hàng</span>
+                    </div>
+                </div>
+                <div class="gallery-item large reveal-up" data-caption="Spa & Wellness thư giãn">
+                    <img src="images/spa.png" alt="Spa" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Spa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-label">Đánh giá</span>
+                <h2>Khách hàng <span class="gold">nói gì</span></h2>
+                <div class="divider"><span>☽</span></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Khách sạn tuyệt vời! View biển đẹp lung linh, phòng rộng rãi và sạch sẽ. Nhân viên rất thân thiện và nhiệt tình. Chắc chắn sẽ quay lại!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Nguyễn Văn An</strong>
+                            <span>Hà Nội</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Spa ở đây cực kỳ thư giãn, nhà hàng phục vụ hải sản tươi ngon. Hồ bơi vô cực là điểm nhấn tuyệt vời. Đáng để trải nghiệm!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Trần Thị Mai</strong>
+                            <span>TP. Hồ Chí Minh</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>"Perfect honeymoon destination! Beautiful beach, amazing rooms, and the staff went above and beyond. The sunset views from the pool are breathtaking."</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>David & Sarah</strong>
+                            <span>Australia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Liên hệ</span>
+                <h2>Liên hệ <span class="gold">với chúng tôi</span></h2>
+                <div class="divider"><span>☽</span></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Địa chỉ</h4>
+                            <p>172 An Dương Vương, Phường Quy Nhơn Nam, Tỉnh Gia Lai</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Điện thoại</h4>
+                            <p>+84 256 123 4567</p>
+                            <p>Hotline: 1900 xxxx</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@moonlighthotel.vn</p>
+                            <p>booking@moonlighthotel.vn</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Giờ làm việc</h4>
+                            <p>Lễ tân: 24/7</p>
+                            <p>Đặt phòng: 7:00 - 22:00</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Zalo"><i class="fas fa-comment-dots"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form reveal-right">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Họ và tên *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email *" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Số điện thoại">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="">Chọn chủ đề</option>
+                                <option>Đặt phòng</option>
+                                <option>Hội nghị / Sự kiện</option>
+                                <option>Dịch vụ spa</option>
+                                <option>Góp ý / Khiếu nại</option>
+                                <option>Khác</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Nội dung tin nhắn *" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> GỬI TIN NHẮN
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container reveal-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.5!2d109.22!3d13.77!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQ2JzEyLjAiTiAxMDnCsDEzJzEyLjAiRQ!5e0!3m2!1svi!2svn!4v1" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">☽</span>
+                        <div class="logo-text">
+                            <span class="logo-name">MOONLIGHT</span>
+                            <span class="logo-sub">HOTEL & RESORT</span>
+                        </div>
+                    </div>
+                    <p>Nơi ánh trăng gặp biển xanh. Trải nghiệm nghỉ dưỡng đẳng cấp 5 sao bên bờ biển Quy Nhơn.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên kết nhanh</h4>
+                    <ul>
+                        <li><a href="#home">Trang chủ</a></li>
+                        <li><a href="#about">Giới thiệu</a></li>
+                        <li><a href="#rooms">Phòng & Suite</a></li>
+                        <li><a href="#services">Dịch vụ</a></li>
+                        <li><a href="#gallery">Hình ảnh</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Dịch vụ</h4>
+                    <ul>
+                        <li><a href="#services">Hồ bơi vô cực</a></li>
+                        <li><a href="#services">Spa & Wellness</a></li>
+                        <li><a href="#services">Nhà hàng & Bar</a></li>
+                        <li><a href="#services">Đưa đón sân bay</a></li>
+                        <li><a href="#services">Tour du lịch</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên hệ</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 172 An Dương Vương, Quy Nhơn Nam, Gia Lai</p>
+                    <p><i class="fas fa-phone-alt"></i> +84 256 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@moonlighthotel.vn</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Moonlight Hotel & Resort. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        <img id="lightboxImg" src="" alt="">
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
